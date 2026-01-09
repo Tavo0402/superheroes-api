@@ -1,0 +1,550 @@
+[
+  {
+    "Name": "Superman",
+    "Powerstats": {
+      "Intelligence": "94",
+      "Strength": "100",
+      "Speed": "100",
+      "Durability": "100",
+      "Power": "100",
+      "Combat": "85"
+    },
+    "Biography": {
+      "FullName": "Clark Kent",
+      "AlterEgos": "Kal-El",
+      "Aliases": [
+        "Man of Steel",
+        "Last Son of Krypton"
+      ],
+      "PlaceOfBirth": "Krypton",
+      "FirstAppearance": "Action Comics #1",
+      "Publisher": "DC Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Kryptonian",
+      "Height": [
+        "6'3",
+        "191 cm"
+      ],
+      "Weight": [
+        "235 lb",
+        "107 kg"
+      ],
+      "EyeColor": "blue",
+      "HairColor": "black"
+    },
+    "Work": {
+      "Occupation": "Reporter",
+      "Base": "Metropolis"
+    },
+    "Connections": {
+      "GroupAffiliation": "Justice League",
+      "Relatives": "Lois Lane (wife), Jonathan Kent (father), Martha Kent (mother)"
+    },
+    "ImageUrl": "/images/superheroes/superman.jpg"
+  },
+  {
+    "Name": "Wonder Woman",
+    "Powerstats": {
+      "Intelligence": "88",
+      "Strength": "100",
+      "Speed": "79",
+      "Durability": "100",
+      "Power": "100",
+      "Combat": "100"
+    },
+    "Biography": {
+      "FullName": "Diana Prince",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "Princess Diana",
+        "Amazon Warrior"
+      ],
+      "PlaceOfBirth": "Themyscira",
+      "FirstAppearance": "All Star Comics #8",
+      "Publisher": "DC Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Female",
+      "Race": "Amazon",
+      "Height": [
+        "6'0",
+        "183 cm"
+      ],
+      "Weight": [
+        "165 lb",
+        "75 kg"
+      ],
+      "EyeColor": "blue",
+      "HairColor": "black"
+    },
+    "Work": {
+      "Occupation": "Warrior, Ambassador",
+      "Base": "Themyscira, Washington D.C."
+    },
+    "Connections": {
+      "GroupAffiliation": "Justice League",
+      "Relatives": "Hippolyta (mother)"
+    },
+    "ImageUrl": "/images/superheroes/wonder_woman.jpg"
+  },
+  {
+    "Name": "Spider-Man",
+    "Powerstats": {
+      "Intelligence": "90",
+      "Strength": "55",
+      "Speed": "67",
+      "Durability": "75",
+      "Power": "74",
+      "Combat": "85"
+    },
+    "Biography": {
+      "FullName": "Peter Parker",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "Spidey",
+        "Web-Slinger"
+      ],
+      "PlaceOfBirth": "New York City",
+      "FirstAppearance": "Amazing Fantasy #15",
+      "Publisher": "Marvel Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Human",
+      "Height": [
+        "5'10",
+        "178 cm"
+      ],
+      "Weight": [
+        "167 lb",
+        "76 kg"
+      ],
+      "EyeColor": "hazel",
+      "HairColor": "brown"
+    },
+    "Work": {
+      "Occupation": "Photographer, Scientist",
+      "Base": "New York City"
+    },
+    "Connections": {
+      "GroupAffiliation": "Avengers, Spider-Verse",
+      "Relatives": "May Parker (aunt), Ben Parker (uncle, deceased)"
+    },
+    "ImageUrl": "/images/superheroes/spider-man.jpg"
+  },
+  {
+    "Name": "Iron Man",
+    "Powerstats": {
+      "Intelligence": "100",
+      "Strength": "85",
+      "Speed": "58",
+      "Durability": "85",
+      "Power": "100",
+      "Combat": "64"
+    },
+    "Biography": {
+      "FullName": "Tony Stark",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "Shellhead",
+        "Golden Avenger"
+      ],
+      "PlaceOfBirth": "Long Island, New York",
+      "FirstAppearance": "Tales of Suspense #39",
+      "Publisher": "Marvel Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Human",
+      "Height": [
+        "6'1",
+        "185 cm"
+      ],
+      "Weight": [
+        "225 lb",
+        "102 kg"
+      ],
+      "EyeColor": "blue",
+      "HairColor": "black"
+    },
+    "Work": {
+      "Occupation": "Inventor, Businessman",
+      "Base": "Stark Tower, Avengers Mansion"
+    },
+    "Connections": {
+      "GroupAffiliation": "Avengers",
+      "Relatives": "Howard Stark (father, deceased), Maria Stark (mother, deceased)"
+    },
+    "ImageUrl": "/images/superheroes/iron_man.jpg"
+  },
+  {
+    "Name": "Thor",
+    "Powerstats": {
+      "Intelligence": "69",
+      "Strength": "100",
+      "Speed": "83",
+      "Durability": "100",
+      "Power": "100",
+      "Combat": "100"
+    },
+    "Biography": {
+      "FullName": "Thor Odinson",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "God of Thunder"
+      ],
+      "PlaceOfBirth": "Asgard",
+      "FirstAppearance": "Journey into Mystery #83",
+      "Publisher": "Marvel Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Asgardian",
+      "Height": [
+        "6'6",
+        "198 cm"
+      ],
+      "Weight": [
+        "640 lb",
+        "290 kg"
+      ],
+      "EyeColor": "blue",
+      "HairColor": "blonde"
+    },
+    "Work": {
+      "Occupation": "Warrior",
+      "Base": "Asgard, Avengers Mansion"
+    },
+    "Connections": {
+      "GroupAffiliation": "Avengers",
+      "Relatives": "Odin (father), Frigga (mother), Loki (brother)"
+    },
+    "ImageUrl": "/images/superheroes/thor.jpg"
+  },
+  {
+    "Name": "Captain America",
+    "Powerstats": {
+      "Intelligence": "69",
+      "Strength": "19",
+      "Speed": "38",
+      "Durability": "55",
+      "Power": "60",
+      "Combat": "100"
+    },
+    "Biography": {
+      "FullName": "Steve Rogers",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "Cap",
+        "Sentinel of Liberty"
+      ],
+      "PlaceOfBirth": "Brooklyn, New York",
+      "FirstAppearance": "Captain America Comics #1",
+      "Publisher": "Marvel Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Human",
+      "Height": [
+        "6'2",
+        "188 cm"
+      ],
+      "Weight": [
+        "220 lb",
+        "100 kg"
+      ],
+      "EyeColor": "blue",
+      "HairColor": "blonde"
+    },
+    "Work": {
+      "Occupation": "Soldier",
+      "Base": "Avengers Mansion"
+    },
+    "Connections": {
+      "GroupAffiliation": "Avengers, S.H.I.E.L.D.",
+      "Relatives": "Peggy Carter (love interest), Sharon Carter (niece)"
+    },
+    "ImageUrl": "/images/superheroes/captain_america.jpg"
+  },
+  {
+    "Name": "Hulk",
+    "Powerstats": {
+      "Intelligence": "88",
+      "Strength": "100",
+      "Speed": "63",
+      "Durability": "100",
+      "Power": "98",
+      "Combat": "85"
+    },
+    "Biography": {
+      "FullName": "Bruce Banner",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "Green Goliath",
+        "Professor Hulk"
+      ],
+      "PlaceOfBirth": "Dayton, Ohio",
+      "FirstAppearance": "Incredible Hulk #1",
+      "Publisher": "Marvel Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Mutant",
+      "Height": [
+        "7'0",
+        "213 cm"
+      ],
+      "Weight": [
+        "1040 lb",
+        "471 kg"
+      ],
+      "EyeColor": "green",
+      "HairColor": "green"
+    },
+    "Work": {
+      "Occupation": "Scientist",
+      "Base": "Mobile"
+    },
+    "Connections": {
+      "GroupAffiliation": "Avengers, Defenders",
+      "Relatives": "Betty Ross (wife), General Ross (father-in-law)"
+    },
+    "ImageUrl": "/images/superheroes/hulk.jpg"
+  },
+  {
+    "Name": "Flash",
+    "Powerstats": {
+      "Intelligence": "88",
+      "Strength": "48",
+      "Speed": "100",
+      "Durability": "60",
+      "Power": "100",
+      "Combat": "80"
+    },
+    "Biography": {
+      "FullName": "Barry Allen",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "Scarlet Speedster"
+      ],
+      "PlaceOfBirth": "Central City",
+      "FirstAppearance": "Showcase #4",
+      "Publisher": "DC Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Human",
+      "Height": [
+        "6'0",
+        "183 cm"
+      ],
+      "Weight": [
+        "195 lb",
+        "88 kg"
+      ],
+      "EyeColor": "blue",
+      "HairColor": "blonde"
+    },
+    "Work": {
+      "Occupation": "Forensic Scientist",
+      "Base": "Central City"
+    },
+    "Connections": {
+      "GroupAffiliation": "Justice League",
+      "Relatives": "Iris West (wife)"
+    },
+    "ImageUrl": "/images/superheroes/flash.jpg"
+  },
+  {
+    "Name": "Green Lantern",
+    "Powerstats": {
+      "Intelligence": "75",
+      "Strength": "80",
+      "Speed": "75",
+      "Durability": "80",
+      "Power": "100",
+      "Combat": "70"
+    },
+    "Biography": {
+      "FullName": "Hal Jordan",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "Emerald Knight"
+      ],
+      "PlaceOfBirth": "Coast City",
+      "FirstAppearance": "Showcase #22",
+      "Publisher": "DC Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Human",
+      "Height": [
+        "6'2",
+        "188 cm"
+      ],
+      "Weight": [
+        "200 lb",
+        "91 kg"
+      ],
+      "EyeColor": "brown",
+      "HairColor": "brown"
+    },
+    "Work": {
+      "Occupation": "Test Pilot",
+      "Base": "Oa, Coast City"
+    },
+    "Connections": {
+      "GroupAffiliation": "Green Lantern Corps, Justice League",
+      "Relatives": "Martin Jordan (father, deceased), Jessica Jordan (mother, deceased)"
+    },
+    "ImageUrl": "/images/superheroes/green_lantern.jpg"
+  },
+  {
+    "Name": "Black Panther",
+    "Powerstats": {
+      "Intelligence": "88",
+      "Strength": "72",
+      "Speed": "67",
+      "Durability": "75",
+      "Power": "60",
+      "Combat": "100"
+    },
+    "Biography": {
+      "FullName": "T'Challa",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "King of Wakanda"
+      ],
+      "PlaceOfBirth": "Wakanda",
+      "FirstAppearance": "Fantastic Four #52",
+      "Publisher": "Marvel Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Human",
+      "Height": [
+        "6'0",
+        "183 cm"
+      ],
+      "Weight": [
+        "200 lb",
+        "91 kg"
+      ],
+      "EyeColor": "brown",
+      "HairColor": "black"
+    },
+    "Work": {
+      "Occupation": "King, Scientist",
+      "Base": "Wakanda"
+    },
+    "Connections": {
+      "GroupAffiliation": "Avengers",
+      "Relatives": "Shuri (sister), Ramonda (mother)"
+    },
+    "ImageUrl": "/images/superheroes/black_panther.jpg"
+  },
+  {
+    "Name": "Batman",
+    "Powerstats": {
+      "Intelligence": "100",
+      "Strength": "26",
+      "Speed": "27",
+      "Durability": "50",
+      "Power": "47",
+      "Combat": "100"
+    },
+    "Biography": {
+      "FullName": "Bruce Wayne",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "The Dark Knight",
+        "World's Greatest Detective"
+      ],
+      "PlaceOfBirth": "Gotham City",
+      "FirstAppearance": "Detective Comics #27",
+      "Publisher": "DC Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Human",
+      "Height": [
+        "6'2",
+        "188 cm"
+      ],
+      "Weight": [
+        "210 lb",
+        "95 kg"
+      ],
+      "EyeColor": "blue",
+      "HairColor": "black"
+    },
+    "Work": {
+      "Occupation": "Businessman, Vigilante",
+      "Base": "Batcave, Gotham City"
+    },
+    "Connections": {
+      "GroupAffiliation": "Justice League",
+      "Relatives": "Thomas Wayne (father), Martha Wayne (mother)"
+    },
+    "ImageUrl": "/images/superheroes/batman.jpg"
+  },
+  {
+    "Name": "Doctor Strange",
+    "Powerstats": {
+      "Intelligence": "100",
+      "Strength": "10",
+      "Speed": "12",
+      "Durability": "84",
+      "Power": "100",
+      "Combat": "60"
+    },
+    "Biography": {
+      "FullName": "Stephen Strange",
+      "AlterEgos": "No alter egos found.",
+      "Aliases": [
+        "Sorcerer Supreme"
+      ],
+      "PlaceOfBirth": "Philadelphia, Pennsylvania",
+      "FirstAppearance": "Strange Tales #110",
+      "Publisher": "Marvel Comics",
+      "Alignment": "good"
+    },
+    "Appearance": {
+      "Gender": "Male",
+      "Race": "Human",
+      "Height": [
+        "6'2",
+        "188 cm"
+      ],
+      "Weight": [
+        "180 lb",
+        "82 kg"
+      ],
+      "EyeColor": "gray",
+      "HairColor": "black"
+    },
+    "Work": {
+      "Occupation": "Sorcerer, Former Surgeon",
+      "Base": "Sanctum Sanctorum, New York"
+    },
+    "Connections": {
+      "GroupAffiliation": "Avengers",
+      "Relatives": "No known relatives"
+    },
+    "ImageUrl": "/images/superheroes/doctor_strange.jpg"
+  }
+
+]

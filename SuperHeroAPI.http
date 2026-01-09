@@ -1,0 +1,13 @@
+@SuperHeroAPI_HostAddress = http://localhost:5009
+
+
+### Obtener todos los superhéroes
+GET {{SuperHeroAPI_HostAddress}}/api/superhero
+Accept: application/json
+
+###
+
+### Obtener un superhéroe por Id (Guid)
+GET {{SuperHeroAPI_HostAddress}}/api/superhero/1
+Accept: application/json
+
